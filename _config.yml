@@ -13,6 +13,7 @@ header_pages:
   - scenarios.md
   - about.md
   - references.md
+  - access.md
   #- rstemp.md
   #- rscond.md
   #- freezethaw.md
