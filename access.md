@@ -23,6 +23,7 @@ Not all maps, charts and other visualisations have sufficiently comprehensive te
 The text alternatives of some visualisations contain only a file or variable name and do not communicate the essential information presented in the image. Screen-reader users may therefore not receive the same information as sighted users.
 
 This content does not fully meet the following WCAG criteria:
+
 • 1.1.1 Non-text Content<br>
 • 1.3.1 Info and Relationships<br>
 • 1.4.1 Use of Colour<br>
