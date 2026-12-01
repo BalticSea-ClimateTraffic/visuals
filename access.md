@@ -104,10 +104,10 @@ If you notice an accessibility issue on the website, please first contact the Fi
 
 ### Contact details of the supervisory authority
 
-Finnish Transport and Communications Agency Traficom
-Accessibility Supervision
-www.webaccessibility.fi
-saavutettavuus@traficom.fi
+Finnish Transport and Communications Agency Traficom<br>
+Accessibility Supervision<br>
+www.webaccessibility.fi<br>
+saavutettavuus@traficom.fi<br>
 Telephone switchboard: +358 29 534 5000
 
 ## Preparation of this statement
