@@ -46,15 +46,6 @@ The ERA5 reanalysis data used in the validation of climate models is also downlo
 Information coming soon.
 <br>
 
-### Accessibility statement
-The website is only partially compliant with the Web Content Accessibility Guidelines at Level AA, thus, some parts of the website may not fully meet accessibility requirements. 
-
-If you experience any difficulties using this website or find content that is not accessible to you, please let us know. 
-Please contact: Tero Mielonen / FMI, tero.mielonen@fmi.fi
-
-Accessibility statement last  updated 13 November 2026
-<br>
-
 <div style="position: relative; width: 100%; height: 600px; text-align: center;">
 
   <div id="spinner"
