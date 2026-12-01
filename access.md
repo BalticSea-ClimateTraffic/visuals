@@ -2,7 +2,7 @@
 layout: page
 title: Accessibility statement
 ---
-This accessibility statement applies to the Climate knowledge for resilient transport in the Baltic Region website:
+This accessibility statement applies to the Climate knowledge for resilient transport in the Baltic Sea region website:
 
 https://balticsea-climatetraffic.github.io/visuals/
 
@@ -16,20 +16,19 @@ The identified accessibility issues mainly concern text alternatives for climate
 
 ### Non-accessible content and functionalities
 
-Text alternatives for climate maps and visualisations
+## Text alternatives for climate maps and visualisations
 
 Not all maps, charts and other visualisations have sufficiently comprehensive text alternatives or accessible data-table alternatives. Some essential information is communicated only through colour, geographical position or visual comparison.
 
 The text alternatives of some visualisations contain only a file or variable name and do not communicate the essential information presented in the image. Screen-reader users may therefore not receive the same information as sighted users.
 
 This content does not fully meet the following WCAG criteria:
-
-1.1.1 Non-text Content
-1.3.1 Info and Relationships
-1.4.1 Use of Colour
+• 1.1.1 Non-text Content<br>
+• 1.3.1 Info and Relationships<br>
+• 1.4.1 Use of Colour<br>
 The main conclusions of the visualisations are described in the surrounding text. If you require the information contained in a map or chart in an accessible format, please contact the Finnish Meteorological Institute using the contact details below.
 
-### Keyboard and assistive-technology access
+## Keyboard and assistive-technology access
 
 Not all content and functions in the interactive visualisations can be operated using only a keyboard. For example, information associated with individual map locations, information displayed on pointer hover and some visualisation controls may not be available to keyboard or screen-reader users.
 
@@ -37,20 +36,20 @@ Changes in dynamic content and the states of some user-interface components are 
 
 This content does not fully meet the following WCAG criteria:
 
-2.1.1 Keyboard
-4.1.2 Name, Role, Value
+• 2.1.1 Keyboard<br>
+• 4.1.2 Name, Role, Value<br>
 
-### Names and language settings of embedded visualisations
+## Names and language settings of embedded visualisations
 
 Some visualisations are embedded in the pages using frames. Not all frames have a programmatically determinable name that describes their content. Some embedded visualisation documents also lack a descriptive page title or a defined document language.
 
 This content does not fully meet the following WCAG criteria:
 
-2.4.2 Page Titled
-3.1.1 Language of Page
-4.1.2 Name, Role, Value
+• 2.4.2 Page Titled<br>
+• 3.1.1 Language of Page<br>
+• 4.1.2 Name, Role, Value<br>
 
-### Heading structure
+## Heading structure
 
 The heading structure is not consistent on all pages. Some pages contain several level-one headings, empty headings or skipped heading levels. The home page does not have a level-one main heading.
 
@@ -58,16 +57,16 @@ This may make it difficult for screen-reader users to understand the structure o
 
 This content does not fully meet the following WCAG criteria:
 
-1.3.1 Info and Relationships
-2.4.6 Headings and Labels
+• 1.3.1 Info and Relationships<br>
+• 2.4.6 Headings and Labels<br>
 
-### Bypassing repeated content
+## Bypassing repeated content
 
 The website does not currently provide a skip link leading directly to the main content. Keyboard and screen-reader users therefore have to navigate through the repeated header and navigation on each page.
 
 This does not fully meet the following WCAG criterion:
 
-2.4.1 Bypass Blocks
+• 2.4.1 Bypass Blocks<br>
 
 ### Correcting the accessibility issues
 
@@ -103,7 +102,7 @@ You may also request the information contained in a map, chart or other website 
 
 If you notice an accessibility issue on the website, please first contact the Finnish Meteorological Institute. If you are not satisfied with the response or do not receive a response within two weeks, you can submit a notification to the Finnish Transport and Communications Agency Traficom. Traficom’s website explains how to submit a complaint or request for clarification and how the matter will be processed.
 
-### Contact details of the supervisory authority
+## Contact details of the supervisory authority
 
 Finnish Transport and Communications Agency Traficom
 Accessibility Supervision
