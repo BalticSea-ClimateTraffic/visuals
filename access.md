@@ -95,9 +95,9 @@ tero.mielonen@fmi.fi
 
 Please include:
 
-the page on which the issue occurs
-as detailed a description of the issue as possible
-the browser and any assistive technology you were using.
+• the page on which the issue occurs<br>
+• as detailed a description of the issue as possible<br>
+• the browser and any assistive technology you were using.<br>
 You may also request the information contained in a map, chart or other website content in an accessible format.
 
 ## Accessibility supervision
