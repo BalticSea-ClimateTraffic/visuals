@@ -73,11 +73,12 @@ This does not fully meet the following WCAG criterion:
 
 We aim to correct the identified issues as part of the further development of the website. Our priorities are to:
 
-provide appropriate text alternatives and, where necessary, accessible data-table alternatives for the visualisations
-improve keyboard and screen-reader access to the visualisations
-add accessible names to embedded visualisations
-correct heading structures and language settings
-add a skip link leading to the main content.
+• provide appropriate text alternatives and, where necessary, accessible data-table alternatives for the visualisations<br>
+• improve keyboard and screen-reader access to the visualisations<br>
+• add accessible names to embedded visualisations<br>
+• correct heading structures and language settings<br>
+• add a skip link leading to the main content.<br>
+
 This statement will be updated as the issues are corrected.
 
 ## Disproportionate burden
